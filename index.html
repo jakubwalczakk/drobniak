@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drobniak: pomoc</title>
+  <meta name="description" content="Pomoc do aplikacji Drobniak, która przechowuje bony kaucyjne w telefonie.">
+  <link rel="icon" type="image/png" href="ikona.png">
+  <link rel="apple-touch-icon" href="ikona.png">
+  <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+  <a class="pomin" href="#tresc">Przejdź do treści</a>
+  <header>
+    <a class="marka" href="./"><img src="ikona.png" alt="" width="40" height="40">Drobniak</a>
+    <nav aria-label="Strony">
+      <a href="./" aria-current="page">Pomoc</a>
+      <a href="polityka-prywatnosci/">Polityka prywatności</a>
+    </nav>
+  </header>
+
+  <main id="tresc">
+    <h1>Pomoc</h1>
+    <p class="wstep">Drobniak przechowuje w telefonie bony kaucyjne, czyli wydruki z automatów na butelki i puszki. Liczy, ile są warte, pokazuje ich kody przy kasie i przypomina, zanim wygasną.</p>
+
+    <h2 id="dodawanie">Jak dodać bon?</h2>
+    <ol>
+      <li>Na ekranie głównym wybierz „Skanuj bon”.</li>
+      <li>Zrób zdjęcie tak, żeby cały kod był w kadrze, albo wybierz zdjęcie z galerii. Możesz też wybrać „Wpisz ręcznie”.</li>
+      <li>Sprawdź pola, uzupełnij brakujące i wybierz „Zapisz”.</li>
+    </ol>
+    <p>Zdjęcie zapisze się razem z bonem.</p>
+
+    <h2 id="odczyt">Co Drobniak odczytuje ze zdjęcia?</h2>
+    <p>Kod kreskowy lub dwuwymiarowy, niezależnie od sklepu. Sklep, kwotę i daty odczytuje na razie tylko z bonów Lidla. Przy pozostałych wpisz je ręcznie.</p>
+    <p>Gdy odczyt jest niepewny, pole zostaje puste, a pod nim jest propozycja do porównania z bonem. Zawsze sprawdź dane przed zapisem.</p>
+
+    <h2 id="kasa">Jak zapłacić bonem przy kasie?</h2>
+    <p>Otwórz sklep i wybierz „Pokaż przy kasie”. Kod pojawi się na całym ekranie, a ekran się rozjaśni. Po zakupach wybierz „Wykorzystany”. Pomyłkę można cofnąć.</p>
+    <div class="karta">
+      <p><strong>Miej przy sobie papierowy bon.</strong> Kod z telefonu sprawdziliśmy na razie tylko w Lidlu, na kasie samoobsługowej. O tym, czy przyjmie go inna kasa lub sklep, decyduje sklep.</p>
+    </div>
+
+    <h2 id="przypomnienia">Jak działają przypomnienia?</h2>
+    <p>Drobniak przypomina o bonach z datą ważności 7 dni i 1 dzień przed jej końcem, o godzinie 10:00. Dni i godzinę zmienisz w ustawieniach. Telefon może pokazać przypomnienie trochę później.</p>
+    <p>Jeśli przypomnienia nie przychodzą, sprawdź, czy Drobniak ma zgodę na powiadomienia w ustawieniach telefonu.</p>
+
+    <h2 id="waznosc">Skąd się bierze data ważności?</h2>
+    <p>Z bonu, jeśli ją odczytamy lub wpiszesz. W przeciwnym razie policzymy ją od daty wydania, gdy sklep ma ustawioną ważność w dniach. Ważność sklepu zmienisz w ustawieniach. Nie zmieni to dat w bonach, które już masz. Jeśli bon mówi co innego, popraw datę.</p>
+
+    <h2 id="sklep">Nie ma mojego sklepu. Co zrobić?</h2>
+    <p>Przy dodawaniu bonu wybierz w polu „Sklep” opcję „Inny sklep…” i wpisz nazwę. Ważność w dniach jest nieobowiązkowa. Nazwę zmienisz w ustawieniach. Tam też usuniesz sklep, w którym nie ma żadnych bonów, także wykorzystanych i wygasłych.</p>
+
+    <h2 id="kopia">Jak zrobić kopię i przenieść bony na nowy telefon?</h2>
+    <ol>
+      <li>Na starym telefonie wybierz w ustawieniach „Zapisz kopię” i zapisz plik tam, gdzie otworzysz go na nowym telefonie, na przykład na dysku w chmurze.</li>
+      <li>Na nowym telefonie zainstaluj Drobniaka, wybierz w ustawieniach „Przywróć z kopii” i wskaż ten plik.</li>
+    </ol>
+    <p>Kopia zawiera bony, zdjęcia i sklepy. Ustawienia przypomnień i wyglądu trzeba wybrać od nowa. Bony, które już są w aplikacji, zostają bez zmian.</p>
+    <div class="karta">
+      <p><strong>Plik kopii nie jest zaszyfrowany.</strong> Kto go ma, może wykorzystać Twoje bony, więc trzymaj go w bezpiecznym miejscu.</p>
+    </div>
+
+    <h2 id="usuwanie">Jak usunąć dane?</h2>
+    <p>Jeden bon usuniesz na jego ekranie przyciskiem „Usuń bon”. Razem z nim zniknie zdjęcie zapisane w aplikacji. Wszystkie dane usuniesz, odinstalowując Drobniaka. Zdjęcia w galerii i zapisane pliki kopii trzeba usunąć osobno.</p>
+    <p>Więcej o danych jest w <a href="polityka-prywatnosci/">polityce prywatności</a>.</p>
+
+    <h2 id="kontakt">Kontakt</h2>
+    <p>Masz pytanie albo coś nie działa? Napisz: <a href="mailto:jakub.walczak4it@gmail.com">jakub.walczak4it@gmail.com</a>. Podaj model telefonu i opisz, co się stało. Nie wysyłaj zdjęć ani kodów niewykorzystanych bonów.</p>
+  </main>
+
+  <footer>
+    <p>Wydawca: Jakub Walczak. Drobniak nie jest powiązany z żadną siecią sklepów. Nazwy sieci należą do ich właścicieli.</p>
+  </footer>
+</body>
+</html>
